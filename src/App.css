@@ -1,0 +1,47 @@
+form{
+    width: 300px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 5px 10px gray;
+}
+form .input-field{
+    width: 100%;
+    margin-bottom: 15px;
+}
+form .input-field label{
+    font-size: 14px;
+    font-weight: 510;
+    color: #444;
+}
+form .input-field input,
+form .input-field select{
+    width: 100%;
+    margin-top: 4px;
+    padding: 8px;
+    border: 2px solid #444;
+    border-radius: 5px;
+}
+form .input-field:focus-within label{
+    color:blue;
+}
+form .input-field:focus-within input,
+form .input-field:focus-within select{
+    border: 2px solid blue;
+}
+form button{
+    margin: 20px 0;
+    width: 100%;
+    padding:12px ;
+    background: blue;
+    color: white;
+    font-weight: 520;
+    cursor: pointer;
+    border: 2px solid blue;
+    border-radius: 10px;
+    transition: all ease-in 0.2s;
+}
+form button:active{
+    scale:0.9;
+}
